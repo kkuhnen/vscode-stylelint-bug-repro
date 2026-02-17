@@ -1,0 +1,8 @@
+{
+  "name": "@repro/react",
+  "private": true,
+  "devDependencies": {
+    "stylelint": "^16.22.0",
+    "stylelint-value-no-unknown-custom-properties": "^6.0.1"
+  }
+}
